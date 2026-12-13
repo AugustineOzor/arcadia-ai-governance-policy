@@ -61,7 +61,3 @@ AI Governance Policy (Board)
 - Accountability matrices with one accountable role per decision
 - Compliance testing and multi-framework mapping
 
-## Author
-
-**Augustine Ozor** · AI Governance and GRC
-[LinkedIn](https://www.linkedin.com/in/augustinetettehozor/) · [Portfolio](https://augustineozor.github.io)
